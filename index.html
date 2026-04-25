@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>English to FOL Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Based English Sentence to FOL Converter</h1>
+    <p class="subtitle">Convert simple English sentences into First Order Logic</p>
+
+    <div class="card">
+        <label>Enter English Sentence</label>
+        <textarea id="sentence" placeholder="Example: All students are intelligent"></textarea>
+
+        <button onclick="convertToFOL()">Convert to FOL</button>
+
+        <div class="output">
+            <h2>FOL Output</h2>
+            <p id="folResult">Your FOL expression will appear here...</p>
+
+            <h2>Rule Applied</h2>
+            <p id="ruleResult">Rule explanation will appear here...</p>
+        </div>
+    </div>
+
+    <div class="examples">
+        <h2>Try These Examples</h2>
+        <ul>
+            <li>All students are intelligent</li>
+            <li>Some students are hardworking</li>
+            <li>No students are lazy</li>
+            <li>Every teacher is educated</li>
+            <li>Janhvi is student</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
